@@ -16,7 +16,20 @@ Hello, World!
 
 ## `break`
 
-Adds a newline to the STDOut
+Adds a newline to the Standard Out
+
+```
+write Thing 1, and...
+break
+write Thing 2.
+```
+
+**Output**
+
+```
+Thing 1, and...
+Thing 2.
+```
 
 # Input
 
