@@ -31,6 +31,22 @@ Thing 1, and...
 Thing 2.
 ```
 
+## `clear`
+
+Clears the Standard Output.
+
+```
+write This text won`t appear!
+clear
+write Spooky.
+```
+
+**Output**
+
+```
+Spooky.
+```
+
 # Input
 
 ## `ask`
