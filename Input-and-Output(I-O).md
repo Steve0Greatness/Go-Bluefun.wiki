@@ -2,6 +2,8 @@
 
 ## `write`
 
+Write to the Standard Output
+
 ```
 write Hello, World!
 ```
@@ -12,9 +14,15 @@ write Hello, World!
 Hello, World!
 ```
 
+## `break`
+
+Adds a newline to the STDOut
+
 # Input
 
 ## `ask`
+
+Asks the user a question and takes input via the Standard Input
 
 ```
 ask What's your name? 
