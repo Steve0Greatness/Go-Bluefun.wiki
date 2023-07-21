@@ -1,0 +1,113 @@
+# Operations
+
+## `add`
+
+Adds 2 numbers, can be variables.
+
+```
+def addTo = 3
+add 2 var:addTo
+write var:res
+```
+
+**Output**
+
+```
+5
+```
+
+## `sub`
+
+Subtracts 2 numbers, can be variables.
+
+```
+def subFrom = 3
+sub 2 var:subFrom
+write var:res
+```
+
+**Output**
+
+```
+-1
+```
+
+## `mul`
+
+Multiplies 2 numbers, can be variables.
+
+```
+def mulTo = 3
+mul 2 var:mulTo
+write var:res
+```
+
+**Output**
+
+```
+6
+```
+
+## `div`
+
+Divides 2 numbers, can be variables.
+
+```
+def divFrom = 6
+div 2 var:divFrom
+write var:res
+```
+
+**Output**
+
+```
+3
+```
+
+## `mod`
+
+Gets of reminder of number1 ÷ number2.
+
+```
+def addTo = 3
+mod 2 var:addTo
+write var:res
+```
+
+**Output**
+
+```
+1
+```
+
+## `pow`
+
+Gets number1 to the power of number2
+
+```
+def powTo = 3
+pow 2 var:powTo
+write var:res
+```
+
+**Output**
+
+```
+8
+```
+
+## `root`
+
+Gets the number2-th root of number 1
+
+```
+def rootOf = 3
+root 8 var:addTo
+write var:res
+```
+
+**Output**
+
+```
+2
+```
