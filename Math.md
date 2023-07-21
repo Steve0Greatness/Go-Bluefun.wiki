@@ -111,3 +111,52 @@ write var:res
 ```
 2
 ```
+
+# Rounding
+
+Rounds a float to an integer.
+
+## `round`
+
+Round to the nearest integer.
+
+```
+round 0.5
+write var:res
+```
+
+**Output**
+
+```
+1
+```
+
+## `floor`
+
+Rounds to the nearest integer that is less than or equal to the number.
+
+```
+floor 0.9
+write var:res
+```
+
+**Output**
+
+```
+0
+```
+
+## `ceil`
+
+Rounds to the nearest integer that is less than or equal to the number.
+
+```
+floor 0.1
+write var:res
+```
+
+**Output**
+
+```
+1
+```
