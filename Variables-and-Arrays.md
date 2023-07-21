@@ -40,3 +40,45 @@ Value 1
 # Arrays
 
 Arrays store multiple values in 1 place, and uses indexes to store values.
+
+## `createArr`
+
+Initializes an array. Can also be used to clear the contents of a pre-existing array 
+
+```
+createArr exampleArray
+```
+
+**Output**
+
+--no output--
+
+## `setArrValue`
+
+Sets an index of an array. The given index an be `next`, this is the equivalent of append in Python.
+
+```
+createArr exampleArray
+setArrValue exampleArray next red
+```
+
+**Output**
+
+--no output--
+
+## `getArrValue`
+
+Gets an index of an array.
+
+```
+createArr exampleArray
+setArrValue exampleArray next red
+getArrValue exampleArray 0
+write var:res
+```
+
+**Output**
+
+```
+red
+```
