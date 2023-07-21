@@ -117,3 +117,20 @@ write var:res
 ```
 red
 ```
+
+## `getArrLength`
+
+Gets how long the array is.
+
+```
+createArr exampleArray
+setArrValue exampleArray next red
+getArrLength exampleArray
+write var:res
+```
+
+**Output**
+
+```
+1
+```
