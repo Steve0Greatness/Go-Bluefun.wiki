@@ -37,6 +37,41 @@ write var:someVar
 Value 1
 ```
 
+## Adding to + Subtracting from a Variable
+
+### `+`
+
+Adds 1 to the given var
+
+```
+def calc = 1
++ calc
+write var:calc
+```
+
+**Output**
+
+```
+2
+```
+
+### `-`
+
+Removes 1 from the given var
+
+```
+def calc = 2
+- calc
+write var:calc
+```
+
+**Output**
+
+```
+1
+```
+
+
 # Arrays
 
 Arrays store multiple values in 1 place, and uses indexes to store values.
