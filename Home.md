@@ -1,5 +1,7 @@
 Welcome to the Go-Bluefun wiki!
 
+# Contents
+
 * [Input and Output(I/O)](../Input-and-Output(I-O))
   * [Output](../Input-and-Output(I-O)#output)
     * [`write`](../Input-and-Output(I-O)#write)
