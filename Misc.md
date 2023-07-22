@@ -6,7 +6,7 @@ Ends the program running. Similar to `os.Exit(1)` in go.
 
 Get a random number between 2 integers
 
-```
+```bluefun
 random 0 15
 write var:res
 ```
@@ -21,7 +21,7 @@ write var:res
 
 Waits for the set number of seconds
 
-```
+```bluefun
 wait 0.5
 ```
 
@@ -38,7 +38,7 @@ Each check can use 1 of 4 operators:
 | `<`      | Less than |
 | `!=`     | Not equal |
 
-```
+```bluefun
 if 1 != 10
 write This will print. 
 if a = b
@@ -46,4 +46,11 @@ write But this won't.
 break
 if a < b
 write a really is less than b
+```
+
+**Output**
+
+```
+This will print. 
+a really is less than b
 ```
