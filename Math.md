@@ -12,7 +12,7 @@ write var:res
 
 **Output**
 
-```bluefun
+```
 5
 ```
 
@@ -28,7 +28,7 @@ write var:res
 
 **Output**
 
-```bluefun
+```
 -1
 ```
 
@@ -44,7 +44,7 @@ write var:res
 
 **Output**
 
-```bluefun
+```
 6
 ```
 
@@ -60,7 +60,7 @@ write var:res
 
 **Output**
 
-```bluefun
+```
 3
 ```
 
@@ -76,7 +76,7 @@ write var:res
 
 **Output**
 
-```bluefun
+```
 1
 ```
 
@@ -92,7 +92,7 @@ write var:res
 
 **Output**
 
-```bluefun
+```
 8
 ```
 
@@ -108,7 +108,7 @@ write var:res
 
 **Output**
 
-```bluefun
+```
 2
 ```
 
@@ -127,7 +127,7 @@ write var:res
 
 **Output**
 
-```bluefun
+```
 1
 ```
 
@@ -142,7 +142,7 @@ write var:res
 
 **Output**
 
-```bluefun
+```
 0
 ```
 
@@ -157,6 +157,6 @@ write var:res
 
 **Output**
 
-```bluefun
+```
 1
 ```
