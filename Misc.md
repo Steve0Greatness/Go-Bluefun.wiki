@@ -37,3 +37,13 @@ Each check can use 1 of 4 operators:
 | `>`      | More than |
 | `<`      | Less than |
 | `!=`     | Not equal |
+
+```
+if 1 != 10
+write This will print. 
+if a = b
+write But this won't.
+break
+if a < b
+write a really is less than b
+```
