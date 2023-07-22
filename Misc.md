@@ -22,7 +22,7 @@ write var:res
 Waits for the set number of seconds
 
 ```
-wait .5
+wait 0.5
 ```
 
 # `if`
