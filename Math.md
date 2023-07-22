@@ -69,8 +69,8 @@ write var:res
 Gets of reminder of number1 ÷ number2.
 
 ```
-def addTo = 3
-mod 2 var:addTo
+def modFrom = 3
+mod 2 var:modFrom
 write var:res
 ```
 
