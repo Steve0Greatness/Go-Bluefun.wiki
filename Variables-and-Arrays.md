@@ -39,7 +39,7 @@ Value 1
 
 ## Adding to + Subtracting from a Variable
 
-### `+`
+### `+`(plus)
 
 Adds 1 to the given var
 
