@@ -102,7 +102,7 @@ Gets the number2-th root of number 1
 
 ```
 def rootOf = 3
-root 8 var:addTo
+root 8 var:rootOf
 write var:res
 ```
 
