@@ -57,4 +57,23 @@ a really is less than b
 
 # `extend`
 
-This is for use inside an [if statement](#if)
+This is for use inside an [if statement](#if), it will extend the if statement by how many specified lines. If no lines are specified it will default to 2.
+
+```bluefun
+def PersonA = Jeffery
+def PersonB = Simon
+if PersonA = PersonB
+extend 5
+write var:PersonA
+write  and 
+write var:PersonB
+write are the same person.
+break
+write And that is that.
+```
+
+**Output**
+
+```
+And that is that.
+```
