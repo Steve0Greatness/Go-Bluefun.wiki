@@ -54,3 +54,7 @@ write a really is less than b
 This will print. 
 a really is less than b
 ```
+
+# `extend`
+
+This is for use inside an [if statement](#if)
