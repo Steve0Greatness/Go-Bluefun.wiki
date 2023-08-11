@@ -2,6 +2,10 @@ Welcome to the Go-Bluefun wiki!
 
 # Language Documentation
 
+* [Command Line Reference](Command-Line-Reference)
+  * [Runtime Options](Command-Line-Reference#runtime-options)
+  * [GO-Bluefun Details](Command-Line-Reference#go-bluefun-details)
+  * [Misc.](Command-Line-Reference#misc)
 * [Input and Output(I/O)](Input-and-Output(I-O))
   * [Output](Input-and-Output(I-O)#output)
     * [`write`](Input-and-Output(I-O)#write)
