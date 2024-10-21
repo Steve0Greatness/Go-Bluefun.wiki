@@ -61,4 +61,5 @@ Welcome to the Go-Bluefun wiki!
   * [`random`](Misc#random)
   * [`wait`](Misc#wait)
   * [`if`](Misc#if)
+  * [`extend`](Misc#extend)
 * [Time and Date](Time-and-Date)
